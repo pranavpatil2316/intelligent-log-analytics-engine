@@ -425,8 +425,3 @@ This project provides practical experience in:
 # Conclusion
 
 The Intelligent Log Analytics and Threat Detection Engine demonstrates how modern cybersecurity monitoring systems collect, analyze, and visualize security events in real time. By combining structured logging, rule-based threat detection, dashboard analytics, and database-backed monitoring, the platform delivers a practical SIEM-style security monitoring environment suitable for learning Blue Team operations and security analytics.
-
-
-# License
-
-This project is open-source and available under the MIT License.
