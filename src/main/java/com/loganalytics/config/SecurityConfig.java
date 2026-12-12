@@ -1,3 +1,4 @@
+// Repository maintenance update.
 package com.loganalytics.config;
 
 import org.springframework.context.annotation.Bean;

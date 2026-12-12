@@ -1,3 +1,4 @@
+// Repository maintenance update.
 package com.loganalytics.model;
 
 import jakarta.persistence.*;

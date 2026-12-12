@@ -1,3 +1,4 @@
+// Repository maintenance update.
 package com.loganalytics;
 
 import org.springframework.boot.SpringApplication;

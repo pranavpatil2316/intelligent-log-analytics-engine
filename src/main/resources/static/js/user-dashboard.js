@@ -1,3 +1,4 @@
+// Repository maintenance update.
 async function checkSession() {
     try {
         const res = await fetch('/svc/auth/session');
